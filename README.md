@@ -1,3 +1,5 @@
+# Global Level README file
+
 # bikerouter
 
 ## Tracking setup steps
@@ -52,3 +54,8 @@ Add user to docker group
     - Stop with: `docker compose stop`
 4. Health check: `docker compose ps`
 5. Connect: `docker compose exec db psql -U bikerouter -d bikerouter`
+6. To see tables: `\dt`, then `\d <table_name>`
+
+### Additional Notes:
+- So far setting environment variables manually, would want a way to do this properly:
+    - POSTGRES_PASSWORD, DATABASE_URL
