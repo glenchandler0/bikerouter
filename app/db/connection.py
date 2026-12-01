@@ -42,8 +42,8 @@ class DBHandler():
             set_={
                 "name": stmt.excluded.name,
                 "short_name": stmt.excluded.short_name,
-                "longitude": stmt.excluded.longitude,
-                "latitude": stmt.excluded.latitude,
+                "longitude": stmt.excluded.lon,
+                "latitude": stmt.excluded.lat,
                 "region_id": stmt.excluded.region_id,
                 "capacity": stmt.excluded.capacity,
                 "rental_uris": stmt.excluded.rental_uris,
