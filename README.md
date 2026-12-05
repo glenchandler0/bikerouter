@@ -59,3 +59,9 @@ Add user to docker group
 ### Additional Notes:
 - So far setting environment variables manually, would want a way to do this properly:
     - POSTGRES_PASSWORD, DATABASE_URL
+
+### Using postgres inspection
+Seeing how many rows
+`SELECT COUNT(*) FROM stations;`
+Clearing a table:
+`TRUNCATE TABLE table_name;`
