@@ -7,7 +7,12 @@ authors = [
     { name = "glenchandler0", email = "glenchandler0@gmail.com" }
 ]
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "pandas>=2.3.3",
+    "psycopg[binary]>=3.3.9",
+    "requests>=2.34.2",
+    "sqlalchemy>=2.0.58",
+]
 
 [project.scripts]
 bikerouter = "bikerouter:main"
