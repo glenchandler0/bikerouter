@@ -11,6 +11,7 @@ PASSWORD = os.environ["POSTGRES_PASSWORD"]
 class DBHandler():
     def __init__(self):
         # TODO: Should this be read from the compose.yaml file?
+        # TODO: Does this handle different tables?
         url_object = URL.create(
             drivername="postgresql+psycopg",
             username="bikerouter",
