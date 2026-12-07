@@ -13,8 +13,8 @@ import pandas as pd
 # - DBHandler should be per table, and assumes schema is already met
 # - This file itself will be broken out into a data formatter type to ensure
 #   an internal representation
-from db.connection import DBHandler
-from db.gbfs import GBFSHandler
+from db.postgresql import DBHandler
+from endpoint.gbfs import GBFSHandler
 
 from sqlalchemy import (
     MetaData,

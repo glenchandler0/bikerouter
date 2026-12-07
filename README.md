@@ -61,6 +61,8 @@ Add user to docker group
     - POSTGRES_PASSWORD, DATABASE_URL
 
 ### Using postgres inspection
+Creating a table
+
 Seeing how many rows
 `SELECT COUNT(*) FROM stations;`
 Clearing a table:
