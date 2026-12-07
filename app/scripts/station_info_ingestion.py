@@ -4,8 +4,6 @@
 
 # Done so in separateable functions that can be picked up and moved later
 # Follows the general structure that will eventually be abstracted into an ingestion worker
-
-import requests
 import pandas as pd
 
 # TODO: 
