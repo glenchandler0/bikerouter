@@ -34,7 +34,7 @@ def insert_station_info(records, db_handler):
 # Format batch of dicts into a pandas df to be handled
 def clean_station_status(batch):
 
-    # import pdb; pdb.set_trace()
+    import pdb; pdb.set_trace()
     # Has nested structure, but seems to work pretty well off the bat
     #   - However, we'll probabyl still want to restructure it
     df = pd.DataFrame(batch)
@@ -59,6 +59,18 @@ def clean_station_status(batch):
     #     ],
     #     'num_ebikes_available': 0
     # }
+    # For now, we primarily need:
+    # - station_id
+    # - num_bikes_available
+    # - num_docks_avilable
+    # - Last reported? What is this a timestamp?
+    #   - Does this tell us how accurate that current info is?
+    # TODO: Research
+    # - Do any of the other fields influence whether 
+    #   those many bikes or docks are available?
+    # - is_renting, is_returning
+    # - Are vehicle types just subsets of the bikes / docks avilable?
+    #   - This this just for extra info?
 
     # How API names it vs how it is in DB
     column_mappings = {
